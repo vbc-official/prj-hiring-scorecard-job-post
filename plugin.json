@@ -1,0 +1,17 @@
+{
+  "name": "prj-hiring-scorecard-job-post",
+  "displayName": "Writing Outcome-Based Hiring Scorecards and Unbiased Job Posts (Viết bảng điểm tuyển dụng theo kết quả và JD không thiên kiến)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-hiring-scorecard-job-post",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Outcome-Based Hiring Scorecards and Unbiased Job Posts | Viết bảng điểm tuyển dụng theo kết quả và JD không thiên kiến - Tạo bảng điểm tuyển dụng gắn với đầu ra 6-12 tháng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-hiring-scorecard-job-post (Viết bảng điểm tuyển dụng theo kết quả và JD không thiên kiến) to my current task",
+    "Validate inputs and checklist for prj-hiring-scorecard-job-post"
+  ]
+}
